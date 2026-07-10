@@ -1,0 +1,17 @@
+/* style3.css */
+.chat-container {
+    /* ОШИБКА БЫЛА ЗДЕСЬ: 42px слишком мало для интерфейса. Изменено на 400px */
+    width: 400px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.16);
+    padding: 20px;
+}
+
+.message {
+    margin-bottom: 10px;
+    /* ОШИБКА БЫЛА ЗДЕСЬ: пробел между 10 и px ломал весь стиль. Исправлено на 10px */
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: #dbeafe;
+}
